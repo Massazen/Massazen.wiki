@@ -6,3 +6,6 @@ _Desde de que ganhei meu primeiro celular fiquei apaixonada pela tecnologia, e p
 
 ### Juliane Campos
 _Comecei a me interessar pela área de tecnologia desde cedo, quando ganhei meu primeiro videogame, e desde então minha vontade de saber mais sobre esse mundo aumento cada dia mais... Atualmente estou no 3° semestre de Sistemas de Informação e pretendo seguir minha carreira como desenvolvedora._
+
+### Luiza Akemi
+_Sou uma pessoa alegre, um pouco tímida e que adora aprender coisas novas. A tecnologia sempre me fascinou pelo fato de que sem ela, o mundo não seria como nós o conhecemos. Pensar nisso sempre me impressionou e por isso, eu quis estudar e cursas Sistemas de Informação no Mackenzie._
