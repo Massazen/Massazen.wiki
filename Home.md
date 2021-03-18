@@ -11,4 +11,4 @@ _Comecei a me interessar pela área de tecnologia desde cedo, quando ganhei meu 
 _Sou uma pessoa alegre, um pouco tímida e que adora aprender coisas novas. A tecnologia sempre me fascinou pelo fato de que sem ela, o mundo não seria como nós o conhecemos. Pensar nisso sempre me impressionou e por isso, eu quis estudar e cursas Sistemas de Informação no Mackenzie._
 
 ### Diagrama de atividades
-https://github.com/Massazen/Massazen/issues/1#issue-835166403
+https://user-images.githubusercontent.com/74503056/111684625-af2b5a00-8805-11eb-94ed-80c3843bc16c.jpeg
