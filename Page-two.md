@@ -4,3 +4,5 @@
 ### Video de Cenário de negócios
 https://youtu.be/bwC0OOgDsS4
 https://www.youtube.com/watch?v=bwC0OOgDsS4
+
+![Video](https://www.youtube.com/watch?v=bwC0OOgDsS4)
