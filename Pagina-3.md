@@ -1,1 +1,1 @@
-### _Diagrama de atividades_
+### Diagrama de atividades
